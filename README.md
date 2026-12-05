@@ -14,3 +14,8 @@ Voir `LISEZMOI.md` pour la liste complète des étapes avant mise en ligne.
 - `config/connexion.php` (identifiants réels, ignoré par Git)
 - les PDF d'épreuves (`uploads/`, ignoré par Git)
 - la liste des matricules ou toute donnée d'étudiant
+
+## Droits d'utilisation
+Tous droits réservés. Le code source est visible publiquement, mais il n'est accompagné d'aucune licence : il ne peut pas être copié, modifié, réutilisé ni redistribué sans l'autorisation écrite de son auteur.
+
+Composants tiers, soumis à leurs propres licences : Font Awesome Free (icônes CC BY 4.0, polices SIL OFL 1.1, code MIT), fichiers dans `css/fa/` et `css/webfonts/`.
