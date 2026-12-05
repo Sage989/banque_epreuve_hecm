@@ -1,0 +1,13 @@
+# Identifiants réels de la base : ne jamais publier
+config/connexion.php
+
+# PDF des épreuves et fichiers envoyés (garder uniquement le .htaccess)
+uploads/*
+!uploads/.htaccess
+
+# Fichiers locaux
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+# Le contenu (épreuves, filières) est réservé aux étudiants connectés.
+# Seules les pages de connexion, d'inscription et les pages légales sont publiques.
+User-agent: *
+Allow: /pages/connexion.php
+Allow: /pages/inscription.php
+Allow: /pages/confidentialite.php
+Allow: /pages/cgu.php
+Allow: /pages/cookies.php
+Allow: /pages/mentions-legales.php
+Disallow: /admin/
+Disallow: /etudiant/
+Disallow: /uploads/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /pages/telecharger.php
